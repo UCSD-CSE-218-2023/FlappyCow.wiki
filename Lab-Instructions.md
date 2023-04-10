@@ -64,7 +64,7 @@ _For your in-class presentations, information from this section can be omitted._
 
 In addition to weekly lab reports, you should also prepare a slide deck to present to the rest of the class. The contents of these slides should for the most part be taken directly from your lab reports (screenshots and copy-and-paste).
 
-Only a few teams will present each Thursday. You will be notified in advance if your group will be 
+Only a few teams will present each Tuesday. You will be notified in advance if your group will be presenting.
 
 Your team's slides should cover the highlights of the main sections of your report as listed above, except for Verification & Testing, which you do not need to cover. Focus on identifying problems relevant to the lab and explaining what/how/why you did to address them.
 
